@@ -1,0 +1,26 @@
+.img1{
+    float: right;
+    margin-left: 45px;
+}
+.a{
+    text-align: justify;
+    margin-left: 20px;
+}
+.b{
+    text-align: justify;
+    margin-left: 20px;
+}
+.img2{
+    float: left;
+    margin-right: 20px;
+}
+.c{
+    text-align: justify;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.d{
+    text-align: justify;
+    margin-left: 20px;
+    margin-right: 20px;
+}
